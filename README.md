@@ -1,9 +1,7 @@
 - 👋 Hi, I’m @PhilippeThunderbolt
 - 👀 I’m interested in fun art Microcontroller projects 
 - 🌱 I’m currently learning Circuit Python and trying to get better at C++
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: He/Him
+- 📫 Reach me at phil@majura.com
 - ⚡ Fun fact: Located in the Silicon Valley Area
 
 <!---
